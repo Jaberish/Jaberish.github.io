@@ -1,0 +1,7 @@
+{
+  "name": "Viking Marble Shooter",
+  "blurb": "Aim the cat, match three marbles of a color, and stop the chain before it reaches the pit. 60 levels across four Norse worlds, then Endless. For Android, iPhone and iPad.",
+  "order": 2,
+  "light": { "bg": "#f6efe0", "card": "#fffaf0", "text": "#2b1d0e", "muted": "#6e5a3c", "accent": "#9a6510", "line": "#e2d3b4" },
+  "dark": { "bg": "#17100a", "card": "#241910", "text": "#f3e3bb", "muted": "#b8a47e", "accent": "#e8b84a", "line": "#4a3620" }
+}

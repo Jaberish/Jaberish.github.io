@@ -1,0 +1,50 @@
+VIKING MARBLE SHOOTER - SUPPORT
+
+Questions or problems? Email hutkutter@gmail.com
+
+Made by HutStacks.
+
+
+HOW TO PLAY
+
+- Drag anywhere to aim, and let go to shoot.
+- Line up three or more marbles of a color to smash them, before the
+  chain reaches the pit.
+- Tap the cat, or the round button at the bottom, to swap the marble you
+  are holding with the next one.
+- Marked marbles do something special when you clear them. The pause
+  screen says what each one does.
+
+
+STARS AND ENDLESS
+
+- Every cleared level earns at least one star. A higher score earns two
+  or three: clear the level faster, and use combos.
+- There are 60 levels across four worlds. Beating the last one opens
+  Endless, which travels through every world and gets harder as it goes.
+
+
+YOUR PROGRESS
+
+Cleared levels, stars, best scores and settings are saved on your device
+only. They don't move to a new phone, and deleting the game deletes them
+too.
+
+
+LANGUAGE
+
+The game starts in your phone's language, if it is one the game speaks.
+To change it, tap the globe button on the title screen or the pause
+screen.
+
+
+"THE GAME RAN INTO A PROBLEM LAST TIME"
+
+If the game hit an error, it keeps a short note about it on your device
+and mentions it the next time it starts. Nothing is sent anywhere unless
+you tap Send report, which opens your phone's share options so you can
+send the note to us yourself.
+
+
+When you email us, please say which phone or tablet you're using, and
+what happened. A screenshot helps.

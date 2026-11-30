@@ -1,0 +1,7 @@
+{
+  "name": "Midnight Snack Attack",
+  "blurb": "30+ snack-sized minigames for up to four players on the same Wi-Fi, or solo against the bots. For Android, iPhone and iPad.",
+  "order": 1,
+  "light": { "bg": "#fbf6ee", "card": "#fff", "text": "#2a2340", "muted": "#6b6480", "accent": "#c2367a", "line": "#eadfd0" },
+  "dark": { "bg": "#1b1730", "card": "#242040", "text": "#f2edf8", "muted": "#b3abc9", "accent": "#ff8ccf", "line": "#3a3460" }
+}
