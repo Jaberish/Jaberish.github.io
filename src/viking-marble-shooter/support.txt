@@ -20,7 +20,7 @@ STARS AND ENDLESS
 
 - Every cleared level earns at least one star. A higher score earns two
   or three: clear the level faster, and use combos.
-- There are 60 levels across four worlds. Beating the last one opens
+- There are 90 levels across six worlds. Beating the last one opens
   Endless, which travels through every world and gets harder as it goes.
 
 
