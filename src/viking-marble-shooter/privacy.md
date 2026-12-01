@@ -37,18 +37,10 @@ device only**:
   device (it turns them down by itself if the game runs slowly).
 - **Ads and ratings:** when you last saw an ad, so ads aren't shown too
   often, and when the store's rating card was last offered.
-- **Crash log:** if the App runs into an error, a short technical note about
-  it (the error message, the App version, the device's operating system and
-  the level being played) so the App can recover and so the problem can be
-  fixed. It contains no personal information.
 
 This information is never sent to us or to anyone else by the App. It stays
 on your device until you delete the App or clear its data, which removes it
 completely.
-
-If you choose to send us a crash report yourself — for example by sharing it
-from the App to your email — we receive only what you send, and use it only
-to fix the problem it describes.
 
 ## Permissions
 
